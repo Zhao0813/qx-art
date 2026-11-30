@@ -2,6 +2,8 @@
 
 这个仓库只放**图片/音频等二进制物料**，不放代码、不放卡文件。多张卡共用一个仓库，靠一级目录分类。
 
+线上仓库：<https://github.com/Zhao0813/qx-art>。卡里锁定 tag `art-2026-12`，换图时打新 tag，老卡不受影响。
+
 ## 目录
 
 ~~~
@@ -56,9 +58,9 @@ python tools/build-media.py --card <slug> --title "<中文卡名>" --src "<卡�
 
 仓库是 jsDelivr 的源。卡里按下面顺序取图，任何一个失败自动换下一个：
 
-1. `https://<子域>.jsdelivr.net/gh/<OWNER>/<REPO>@<版本>/<slug>/<相对路径>`（4 个子域轮换）
-2. `https://gh-proxy.com/https://raw.githubusercontent.com/<OWNER>/<REPO>/<版本>/<slug>/<相对路径>`
-3. `https://raw.githubusercontent.com/<OWNER>/<REPO>/<版本>/<slug>/<相对路径>`（兜底，吃匿名限流）
+1. `https://<子域>.jsdelivr.net/gh/Zhao0813/qx-art@<版本>/<slug>/<相对路径>`（4 个子域轮换）
+2. `https://gh-proxy.com/https://raw.githubusercontent.com/Zhao0813/qx-art/<版本>/<slug>/<相对路径>`
+3. `https://raw.githubusercontent.com/Zhao0813/qx-art/<版本>/<slug>/<相对路径>`（兜底，吃匿名限流）
 
 `<版本>` 用 tag 或 commit，**不要用 main**：main 是移动的，换图或新增角色会让老卡读到不一致的内容。
 
