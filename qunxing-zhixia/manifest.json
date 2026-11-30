@@ -1,0 +1,55 @@
+{
+  "card": "群星之下",
+  "slug": "qunxing-zhixia",
+  "schema": 1,
+  "generated": "2026-11-30T13:44:34+08:00",
+  "spec": {
+    "portrait": "768w",
+    "face": "256x256",
+    "quality": 82
+  },
+  "items": {
+    "emp-01": {
+      "name": "海伦娜",
+      "faction": "艾森帝国",
+      "p": "portrait/emp-01_v8.webp",
+      "pb": 101942,
+      "pw": 768,
+      "ph": 1152,
+      "pv": 8,
+      "f": "face/emp-01_v8.webp",
+      "fb": 12570,
+      "fw": 256,
+      "fh": 256,
+      "fv": 8
+    },
+    "emp-02": {
+      "name": "卡西安",
+      "faction": "艾森帝国",
+      "p": "portrait/emp-02_v3.webp",
+      "pb": 104870,
+      "pw": 768,
+      "ph": 1152,
+      "pv": 3,
+      "f": "face/emp-02_v4.webp",
+      "fb": 13000,
+      "fw": 256,
+      "fh": 256,
+      "fv": 4
+    },
+    "emp-03": {
+      "name": "玛戈",
+      "faction": "艾森帝国",
+      "p": "portrait/emp-03_v7.webp",
+      "pb": 100426,
+      "pw": 768,
+      "ph": 1152,
+      "pv": 7,
+      "f": "face/emp-03_v7.webp",
+      "fb": 10482,
+      "fw": 256,
+      "fh": 256,
+      "fv": 7
+    }
+  }
+}
