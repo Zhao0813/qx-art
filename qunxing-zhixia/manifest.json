@@ -2,7 +2,7 @@
   "card": "群星之下",
   "slug": "qunxing-zhixia",
   "schema": 1,
-  "generated": "2026-12-07T12:35:10+08:00",
+  "generated": "2026-12-07T12:37:55+08:00",
   "spec": {
     "portrait": "768w",
     "face": "256x256",
@@ -74,7 +74,7 @@
       "ph": 1152,
       "pv": 1,
       "f": "face/emp-05_v1.webp",
-      "fb": 8634,
+      "fb": 9006,
       "fw": 256,
       "fh": 256,
       "fv": 1
