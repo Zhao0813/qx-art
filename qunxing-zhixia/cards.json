@@ -1,0 +1,25 @@
+{
+  "roles": [
+    {
+      "id": "eisen-helena",
+      "n": "海伦娜"
+    },
+    {
+      "id": "eisen-cassian",
+      "n": "卡西安"
+    },
+    {
+      "id": "eisen-margo",
+      "n": "玛戈"
+    },
+    {
+      "id": "eisen-ottilie",
+      "n": "奥蒂莉"
+    },
+    {
+      "id": "eisen-vera",
+      "n": "薇拉"
+    }
+  ],
+  "bytes": 569154
+}
