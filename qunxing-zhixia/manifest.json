@@ -1,19 +1,19 @@
 [
   {
-    "id": "eisen-helena",
-    "n": "海伦娜",
-    "p": "portrait/eisen-helena_v8.webp",
-    "f": "face/eisen-helena_v8.webp",
-    "pb": 118884,
-    "fb": 15136
-  },
-  {
     "id": "eisen-cassian",
     "n": "卡西安",
     "p": "portrait/eisen-cassian_v3.webp",
     "f": "face/eisen-cassian_v4.webp",
     "pb": 122874,
     "fb": 14986
+  },
+  {
+    "id": "eisen-helena",
+    "n": "海伦娜",
+    "p": "portrait/eisen-helena_v8.webp",
+    "f": "face/eisen-helena_v8.webp",
+    "pb": 118884,
+    "fb": 15136
   },
   {
     "id": "eisen-margo",
@@ -30,6 +30,14 @@
     "f": "face/eisen-ottilie_v3.webp",
     "pb": 80878,
     "fb": 10114
+  },
+  {
+    "id": "eisen-renate",
+    "n": "蕾娜特",
+    "p": "portrait/eisen-renate_v1.webp",
+    "f": "face/eisen-renate_v1.webp",
+    "pb": 127436,
+    "fb": 14600
   },
   {
     "id": "eisen-vera",
